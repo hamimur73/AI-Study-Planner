@@ -1,0 +1,42 @@
+.result-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.copy-btn{
+    padding:10px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    background:#2563eb;
+    color:white;
+    transition:.3s;
+}
+
+.copy-btn:hover{
+    transform:scale(1.05);
+    background:#1d4ed8;
+}
+.button-group{
+    display:flex;
+    gap:12px;
+}
+
+.pdf-btn{
+    padding:10px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    background:#16a34a;
+    color:white;
+    transition:.3s;
+}
+
+.pdf-btn:hover{
+    transform:scale(1.05);
+    background:#15803d;
+}
